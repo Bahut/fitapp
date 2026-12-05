@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+*.apk
+*.aab
+.env
+server/.env
+server/app-token.txt
+.wrangler/
+.dev.vars
